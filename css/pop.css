@@ -13,10 +13,10 @@
 
 .popup-content {
   display: flex;
-  flex-direction: row;
+  flex-direction: column;
   background: #fff;
   width: 90%;
-  max-width: 850px;
+  max-width: 460px;
   border-radius: 12px;
   overflow: hidden;
   box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
@@ -25,9 +25,10 @@
 
 .popup-image {
   flex: 1;
-  min-width: 300px;
+  min-width: 500px;
   max-width: 400px;
   background: #fff;
+  object-position: center;
 }
 
 .popup-image img {
