@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>B.Tech Course Detail</title>
+  <link rel="icon" href="/assets/chat.png" type="image/png"/>
+  <link rel="stylesheet" href="/css/style5.css" />
+  <link rel="stylesheet" href="/css/pop.css" />
+  <link rel="stylesheet" href="/css/footer.css" />
+  <link rel="stylesheet" href="/css/header.css" />
+  <script src="/js/pop.js" defer></script>
+</head>
+
+<body>
+
+  <div class="popup-overlay" id="popup">
+  <div class="popup-content">
+    <div class="popup-image">
+      <img src="/assets/pop.jpg" alt="Counseling Image" />
+    </div>
+    <div class="popup-box">
+      <span class="close-btn" onclick="closePopup()">&times;</span>
+      <h2>Book a Counselling Session</h2>
+      <form action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="220da9cc-85d1-4dcf-9b48-20c6c3e771e3" />
+
+        <label for="name">Your Name</label>
+        <input type="text" name="name" required placeholder="Enter your name" />
+
+        <label for="email">Your Email</label>
+        <input type="email" name="email" required placeholder="Enter your email" />
+
+        <label for="contact">Your Contact Number</label>
+        <input type="text" name="contact" required placeholder="Enter your contact number" />
+
+        <label for="Course">Your Course</label>
+        <select id="Course" name="Course" required>
+          <option value="" disabled selected hidden>Select your branch</option>
+          <option value="MBBS">MBBS</option>
+          <option value="MBA">MBA</option>
+          <option value="B.Tech">B.Tech</option>
+          <option value="BDS">BDS</option>
+          <option value="BAMS">BAMS</option>
+          <option value="BHMS">BHMS</option>
+        </select>
+
+        <button type="submit">Submit</button>
+        <input type="hidden" name="redirect" value="/welcome.html" />
+      </form>
+    </div>
+  </div>
+  </div>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header">
+  <div class="container">
+    <a href="/index.html" class="logo">
+      <img src="/assets/logo.png" alt="CollegeSujhav Logo">
+    </a>
+    <button class="menu-toggle" id="menuToggle">&#9776;</button>
+    <nav class="nav-menu" id="navMenu">
+      <ul>
+        <li><a href="/index.html">Home</a></li>
+        <li><a href="/about.html">About Us</a></li>
+        <li class="dropdown">
+          <button class="dropdown-toggle">Courses</button>
+          <ul class="dropdown-menu">
+            <li><a href="/mba.html">MBA</a></li>
+            <li><a href="/btech.html">B.Tech</a></li>
+            <li><a href="/mbbs.html">MBBS</a></li>
+            <li><a href="/bds.html">BDS</a></li>
+            <li><a href="/bhms.html">BHMS</a></li>
+            <li><a href="/bams.html">BAMS</a></li>
+          </ul>
+        </li>
+        <li><a href="/college.html">Colleges</a></li>
+        <li><a href="/contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- ================= MAIN CONTENT ================= -->
+<div class="course-detail-container">
+
+  <!-- LEFT CONTENT -->
+  <div class="course-content">
+    <h5 class="breadcrumb">Course Detail</h5>
+    <h1 class="main-heading">B.Tech</h1>
+
+    <img src="/assets/feature2.jpg" alt="B.Tech Students" class="banner-img"/>
+
+    <h3>B.Tech Course: Complete Guide to an Engineering Career</h3>
+    <p>
+      B.Tech (Bachelor of Technology) is a four-year undergraduate engineering
+      program for students who want to build careers in technology, design,
+      infrastructure, manufacturing, software, research, and innovation. The
+      course combines core science concepts with practical engineering skills.
+    </p>
+
+    <h3>Eligibility Criteria for B.Tech</h3>
+    <p>
+      Students should complete 10+2 with Physics, Chemistry, and Mathematics
+      from a recognized board. Most institutes require a minimum aggregate score
+      in the qualifying exam, and admission is commonly based on entrance exams
+      such as JEE Main, JEE Advanced, MHT CET, or other state-level engineering
+      entrance tests.
+    </p>
+
+    <h3>Admission Process</h3>
+    <p>
+      The B.Tech admission process usually includes entrance exam registration,
+      result declaration, choice filling, counseling, document verification, and
+      final seat allotment. Some private universities also conduct their own
+      entrance tests or consider direct admission based on academic performance.
+    </p>
+
+    <h3>B.Tech Course Curriculum</h3>
+    <p>
+      The curriculum is designed to build a strong technical base in the first
+      year and then move into branch-specific subjects, labs, projects, and
+      industry training. Students also learn communication, problem solving, and
+      project management skills.
+    </p>
+
+    <h3>Popular B.Tech Specializations</h3>
+    <p>
+      Students can choose branches based on interest, aptitude, and career goals:
+      <br>- Computer Science Engineering
+      <br>- Information Technology
+      <br>- Electronics and Communication Engineering
+      <br>- Mechanical Engineering
+      <br>- Civil Engineering
+      <br>- Electrical Engineering
+      <br>- Artificial Intelligence and Data Science
+    </p>
+
+    <h3>Internships and Projects</h3>
+    <p>
+      Engineering colleges usually include practical labs, mini projects,
+      internships, final-year projects, workshops, hackathons, and industrial
+      visits. These experiences help students connect classroom learning with
+      real-world engineering problems.
+    </p>
+
+    <h3>B.Tech Course Duration and Fees</h3>
+    <p>
+      B.Tech is generally a 4-year program divided into 8 semesters. Fees vary
+      by college type, branch, location, and facilities. Government institutions
+      are usually more affordable, while private universities may have higher
+      tuition and hostel expenses.
+    </p>
+
+    <h3>Career Prospects After B.Tech</h3>
+    <p>
+      B.Tech graduates can work as:
+      <br>- Software Developers
+      <br>- Data Analysts
+      <br>- Mechanical Design Engineers
+      <br>- Civil Site Engineers
+      <br>- Electronics Engineers
+      <br>- Network Engineers
+      <br>- Product Managers
+      <br>- Entrepreneurs
+    </p>
+  </div>
+
+  <!-- RIGHT SIDEBAR -->
+  <aside class="sidebar">
+    <div class="features-box">
+      <h3>Course Features</h3>
+      <p><strong>Course Type:</strong> Undergraduate</p>
+      <p><strong>Rating:</strong> 4.7</p>
+      <p><strong>Entrance Exam:</strong> JEE Main / MHT CET</p>
+      <p><strong>Skill Level:</strong> Foundation to Advanced</p>
+      <p><strong>Duration:</strong> 4 Years</p>
+      <p><strong>Language:</strong> English</p>
+      <a href="/contact.html"><button>Contact Us</button></a>
+    </div>
+    <div class="recent-courses">
+      <h3>Recent Courses</h3>
+      <a href="/mba.html">
+      <div class="mini-card">
+        <img src="/assets/mba.jpg" alt="MBA">
+        <div>
+          <h4>MBA</h4>
+          <p>4.6 CAT / MAT / XAT</p>
+        </div>
+      </div>
+      </a>
+      <a href="/mbbs.html">
+      <div class="mini-card">
+        <img src="/assets/med.jpg" alt="MBBS">
+        <div>
+          <h4>MBBS</h4>
+          <p>4.5 NEET</p>
+        </div>
+      </div>
+      </a>
+      <a href="/bds.html">
+      <div class="mini-card">
+        <img src="/assets/dent.jpg" alt="BDS">
+        <div>
+          <h4>BDS</h4>
+          <p>4.5 NEET</p>
+        </div>
+      </div>
+      </a>
+      <a href="/bams.html">
+      <div class="mini-card">
+        <img src="/assets/ayur.jpg" alt="BAMS">
+        <div>
+          <h4>BAMS</h4>
+          <p>4.5 NEET</p>
+        </div>
+      </div>
+      </a>
+    </div>
+  </aside>
+
+</div>
+
+<footer class="main-footer">
+  <div class="footer-container">
+    <div class="footer-col2">
+      <a href="/index.html">
+      <img src="/assets/logo.png" alt="CollegeSujhav Logo">
+      </a>
+      <p>Since its founding in 2020, CollegeSujhav has grown into one of India's trusted platforms <br> for student counseling and college selection services. Thousands of students who explored <br> colleges through CollegeSujhav have successfully secured admissions in top institutions across India. <br>
+        These students are now thriving in their chosen fields. We proudly partner with reputed universities and <br> medical colleges, offering accurate guidance and authentic admission support.
+      </p>
+    </div>
+
+    <div class="footer-col">
+      <h3>Get In Touch</h3>
+      <hr>
+      <p>Noida<br>Bhopal, Nagpur<br>Bangaluru and Kolkata</p>
+      <p><a href="mailto:support@collegesujhav.in"><strong>support@collegesujhav.in</strong></a></p>
+      <p><strong>+91-8810342139</strong></p>
+    </div>
+
+    <div class="footer-col">
+      <h3>QuickLinks</h3>
+      <hr>
+      <ul>
+        <li><a href="/index.html">Home</a></li>
+        <li><a href="/about.html">About Us</a></li>
+        <li><a href="/terms.html">Terms</a></li>
+        <li><a href="/privacy.html">Privacy Policy</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Socials</h3>
+      <hr>
+      <div class="social-icons">
+        <a href="https://www.facebook.com/share/16vXd5F3JV/"><img src="https://img.icons8.com/ios-filled/24/ffffff/facebook.png" alt="Facebook"/></a>
+        <a href="https://wa.me/918810342139"><img src="https://img.icons8.com/ios-filled/24/ffffff/whatsapp.png" alt="WhatsApp"/></a>
+        <a href="https://www.instagram.com/collegesujhav?igsh=dnhwczR0dXRldDQ3"><img src="https://img.icons8.com/ios-filled/24/ffffff/instagram.png" alt="Instagram"/></a>
+        <a href="https://www.threads.com/@collegesujhav"><img src="https://img.icons8.com/ios-filled/24/ffffff/threads.png" alt="Threads"/></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+  <!-- WhatsApp Button -->
+  <a href="https://wa.me/918810342139" class="whatsapp-float" target="_blank">
+    <img src="https://img.icons8.com/ios-filled/50/ffffff/whatsapp.png" alt="WhatsApp">
+  </a>
+
+  <!-- call button -->
+  <a href="tel:8810342139" class="call-float" target="_blank">
+    <img src="https://img.icons8.com/ios-filled/50/ffffff/phone.png" alt="Call">
+  </a>
+
+</body>
+</html>
