@@ -5,6 +5,7 @@
 body {
   background: #f5f7fb;
   margin: 0;
+  font-family: 'Segoe UI', sans-serif;
 }
 
 .ccontainer {
@@ -24,6 +25,8 @@ body {
 
 .college-img {
   width: 100%;
+  max-height: 430px;
+  object-fit: cover;
   border-radius: 6px;
   margin-bottom: 15px;
 }
@@ -46,11 +49,22 @@ body {
 }
 
 .form-box input,
+.form-box label,
 .form-box select,
 .form-box button {
   width: 100%;
-  padding: 10px;
   margin-top: 10px;
+}
+
+.form-box input,
+.form-box select,
+.form-box button {
+  padding: 10px;
+}
+
+.form-box label {
+  display: block;
+  font-weight: 600;
 }
 
 .form-box button {
@@ -76,6 +90,49 @@ table td {
 table th {
   background: #f0f0f0;
   text-align: left;
+}
+
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.overview-table th {
+  width: 34%;
+}
+
+.two-column-list {
+  columns: 2;
+  column-gap: 40px;
+}
+
+.note-box {
+  background: #f2f2f2;
+  padding: 12px 15px;
+  margin: 20px 0;
+  border-left: 4px solid #1e3a8a;
+}
+
+.faq-list {
+  display: grid;
+  gap: 14px;
+}
+
+.faq-item {
+  border: 1px solid #6ea8dc;
+  border-radius: 4px;
+  padding: 14px 16px;
+  background: #f7fbff;
+}
+
+.faq-item h3 {
+  font-size: 16px;
+  margin: 0 0 8px;
+}
+
+.rating-line {
+  color: #f59e0b;
+  font-weight: 700;
 }
 
 /* SIDEBAR */
@@ -196,5 +253,9 @@ a {
   .form-box button,
   .features-box button {
     width: 100%;
+  }
+
+  .two-column-list {
+    columns: 1;
   }
 }
