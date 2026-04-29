@@ -3,98 +3,181 @@
 }
 
 body {
-  background: #f5f7fb;
   margin: 0;
+  background: #f4f7fb;
+  color: #1f2937;
   font-family: 'Segoe UI', sans-serif;
+  overflow-x: hidden;
 }
 
 .ccontainer {
   display: grid;
-  grid-template-columns: 70% 30%;
-  gap: 20px;
-  max-width: 1300px;
-  margin: 20px auto;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  gap: 28px;
+  width: min(100% - 40px, 1240px);
+  margin: 34px auto;
+  align-items: start;
 }
 
-/* LEFT CONTENT */
 .ccontent {
-  background: #fff;
-  padding: 20px;
+  min-width: 0;
+  background: #ffffff;
+  border: 1px solid #dfe7f1;
   border-radius: 8px;
+  padding: 24px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
 }
 
 .college-img {
+  display: block;
   width: 100%;
-  max-height: 430px;
+  height: 380px;
   object-fit: cover;
-  border-radius: 6px;
-  margin-bottom: 15px;
+  border-radius: 8px;
+  margin-bottom: 22px;
+  background: #e5e7eb;
+}
+
+.ccontent h1 {
+  color: #102a56;
+  font-size: 34px;
+  line-height: 1.2;
+  margin: 0 0 16px;
+}
+
+.ccontent h2 {
+  color: #102a56;
+  font-size: 24px;
+  line-height: 1.3;
+  margin: 34px 0 12px;
+}
+
+.ccontent h3 {
+  color: #102a56;
+  line-height: 1.35;
+}
+
+.ccontent p,
+.ccontent li {
+  color: #374151;
+  font-size: 15.5px;
+  line-height: 1.75;
 }
 
 .apply-btn {
-  background: #28a745;
-  color: #fff;
-  padding: 10px 18px;
-  border: none;
-  border-radius: 4px;
+  display: inline-block;
+  background: #20b455;
+  color: #ffffff;
+  border: 0;
+  border-radius: 6px;
+  padding: 12px 18px;
+  margin: 8px 0 18px;
+  font-weight: 800;
   cursor: pointer;
-  margin: 10px 0;
+}
+
+.apply-btn:hover {
+  background: #168a40;
 }
 
 .form-box {
-  background: #6ea8dc;
-  padding: 20px;
-  margin: 20px 0;
-  border-radius: 6px;
+  margin: 24px 0 30px;
+  padding: 26px;
+  border-radius: 8px;
+  background: #d9ecff;
+  border: 1px solid #9cc7ef;
 }
 
-.form-box input,
-.form-box label,
-.form-box select,
-.form-box button {
-  width: 100%;
-  margin-top: 10px;
-}
-
-.form-box input,
-.form-box select,
-.form-box button {
-  padding: 10px;
+.form-box h3 {
+  margin: 0 0 16px;
+  font-size: 17px;
 }
 
 .form-box label {
   display: block;
-  font-weight: 600;
+  width: 100%;
+  margin: 14px 0 6px;
+  color: #102a56;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.form-box input,
+.form-box select {
+  width: 100%;
+  min-height: 44px;
+  border: 1px solid #94a3b8;
+  border-radius: 4px;
+  padding: 10px 12px;
+  background: #ffffff;
+  font-size: 15px;
 }
 
 .form-box button {
-  background: #000;
-  color: #fff;
-  border: none;
+  width: 100%;
+  min-height: 44px;
+  margin-top: 14px;
+  background: #111827;
+  color: #ffffff;
+  border: 0;
+  border-radius: 4px;
+  font-weight: 800;
   cursor: pointer;
 }
 
-/* TABLE */
-table {
-  width: 100%;
-  border-collapse: collapse;
-  margin-top: 15px;
+.form-box button:hover {
+  background: #d71920;
 }
 
-table th,
-table td {
-  border: 1px solid #ddd;
-  padding: 10px;
-}
-
-table th {
-  background: #f0f0f0;
-  text-align: left;
+.college-section {
+  margin-top: 8px;
 }
 
 .table-responsive {
   width: 100%;
   overflow-x: auto;
+  margin: 12px 0 22px;
+  border: 1px solid #d8e1ed;
+  border-radius: 8px;
+  -webkit-overflow-scrolling: touch;
+}
+
+table {
+  width: 100%;
+  min-width: 640px;
+  border-collapse: collapse;
+  margin: 0;
+  background: #ffffff;
+}
+
+table th,
+table td {
+  border-bottom: 1px solid #e5edf6;
+  border-right: 1px solid #e5edf6;
+  padding: 11px 12px;
+  vertical-align: top;
+  text-align: left;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+table th {
+  background: #102a56;
+  color: #ffffff;
+  font-weight: 800;
+}
+
+table tr:nth-child(even) td {
+  background: #f8fbff;
+}
+
+table tr:last-child td {
+  border-bottom: 0;
+}
+
+table th:last-child,
+table td:last-child {
+  border-right: 0;
 }
 
 .overview-table th {
@@ -103,14 +186,21 @@ table th {
 
 .two-column-list {
   columns: 2;
-  column-gap: 40px;
+  column-gap: 44px;
+  margin-top: 10px;
 }
 
 .note-box {
-  background: #f2f2f2;
-  padding: 12px 15px;
-  margin: 20px 0;
-  border-left: 4px solid #1e3a8a;
+  margin: 24px 0;
+  padding: 14px 16px;
+  background: #f1f5f9;
+  border-left: 4px solid #102a56;
+  border-radius: 4px;
+}
+
+.note-box a {
+  color: #102a56;
+  font-weight: 700;
 }
 
 .faq-list {
@@ -119,143 +209,176 @@ table th {
 }
 
 .faq-item {
-  border: 1px solid #6ea8dc;
-  border-radius: 4px;
-  padding: 14px 16px;
-  background: #f7fbff;
+  padding: 16px;
+  border: 1px solid #b6d5f4;
+  border-left: 5px solid #2f80ed;
+  border-radius: 8px;
+  background: #f8fbff;
 }
 
 .faq-item h3 {
-  font-size: 16px;
   margin: 0 0 8px;
+  font-size: 16px;
+}
+
+.faq-item p {
+  margin: 0;
 }
 
 .rating-line {
+  margin-top: 24px;
   color: #f59e0b;
-  font-weight: 700;
-}
-
-/* SIDEBAR */
-.sidebar .box {
-  background: #fff;
-  padding: 15px;
-  border-radius: 8px;
-  margin-bottom: 20px;
+  font-weight: 800;
 }
 
 .sidebar {
-  flex: 1;
-}
-
-.recent-courses {
-  margin-top: 40px;
-}
-
-.recent-courses h3 {
-  font-size: 18px;
-  margin-bottom: 15px;
-}
-
-.mini-card {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  margin-bottom: 15px;
-  border: #0a0a23 2px solid;
-  border-radius: 10px;
-}
-
-.mini-card img {
-  width: 103px;
-  height: 103px;
-  border-radius: 6px;
-}
-
-a {
-    text-decoration: none;
-    color: #000000;
+  position: sticky;
+  top: 18px;
+  min-width: 0;
 }
 
 .features-box {
-  background: #1e3a8a;
-  color: white;
-  padding: 20px;
+  background: #102a56;
+  color: #ffffff;
   border-radius: 8px;
+  padding: 22px;
+  box-shadow: 0 10px 24px rgba(16, 42, 86, 0.18);
 }
 
-.features-box h3 {
+.features-box h3,
+.recent-courses h3 {
+  margin: 0 0 16px;
   font-size: 20px;
-  margin-bottom: 20px;
+}
+
+.features-box p {
+  margin: 0 0 12px;
+  color: #ffffff;
+  line-height: 1.5;
+}
+
+.features-box a {
+  color: inherit;
+  text-decoration: none;
 }
 
 .features-box button {
-  margin-top: 20px;
-  background: red;
-  color: white;
-  border: none;
-  padding: 10px 15px;
-  font-weight: bold;
+  width: 100%;
+  margin-top: 10px;
+  background: #d71920;
+  color: #ffffff;
+  border: 0;
+  border-radius: 6px;
+  padding: 11px 15px;
+  font-weight: 800;
   cursor: pointer;
 }
 
-/* RESPONSIVE */
-@media (max-width: 900px) {
-  .container {
-    grid-template-columns: 1fr;
-  }
+.recent-courses {
+  margin-top: 24px;
 }
 
-/* =========================
-   LARGE SCREENS (≤ 1400px)
-   ========================= */
-@media (max-width: 1400px) {
-  .ccontainer {
-    margin-left: 100px;
-    margin-right: 100px;
-  }
+.mini-card {
+  display: grid;
+  grid-template-columns: 86px minmax(0, 1fr);
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 14px;
+  padding: 10px;
+  background: #ffffff;
+  border: 1px solid #dfe7f1;
+  border-radius: 8px;
 }
 
-/* =========================
-   TABLETS & SMALL LAPTOPS (≤ 1024px)
-   ========================= */
+.mini-card img {
+  width: 86px;
+  height: 86px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.mini-card h4 {
+  margin: 0 0 6px;
+  color: #102a56;
+}
+
+.mini-card p {
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+a {
+  color: #102a56;
+  text-decoration: none;
+}
+
 @media (max-width: 1024px) {
   .ccontainer {
     grid-template-columns: 1fr;
-    margin-left: 40px;
-    margin-right: 40px;
+    width: min(100% - 32px, 900px);
+  }
+
+  .sidebar {
+    position: static;
   }
 }
 
-/* =========================
-   MOBILE DEVICES (≤ 600px)
-   ========================= */
-@media (max-width: 600px) {
+@media (max-width: 680px) {
   .ccontainer {
-    margin-left: 10px;
-    margin-right: 10px;
+    width: min(100% - 20px, 640px);
+    margin: 20px auto;
   }
 
   .ccontent {
-    padding: 15px;
+    padding: 16px;
   }
 
-  .mini-card {
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 10px;
+  .college-img {
+    height: 230px;
+    margin-bottom: 18px;
   }
 
-  .mini-card img {
-    width: 100%;
-    height: auto;
+  .ccontent h1 {
+    font-size: 27px;
   }
 
-  .form-box button,
-  .features-box button {
-    width: 100%;
+  .ccontent h2 {
+    font-size: 21px;
+  }
+
+  .form-box {
+    padding: 18px;
+  }
+
+  table {
+    min-width: 680px;
   }
 
   .two-column-list {
     columns: 1;
+  }
+
+  .mini-card {
+    grid-template-columns: 78px minmax(0, 1fr);
+  }
+
+  .mini-card img {
+    width: 78px;
+    height: 78px;
+  }
+}
+
+@media (max-width: 420px) {
+  .college-img {
+    height: 200px;
+  }
+
+  .ccontent h1 {
+    font-size: 24px;
+  }
+
+  .apply-btn {
+    width: 100%;
   }
 }

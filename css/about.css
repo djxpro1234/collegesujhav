@@ -7,6 +7,7 @@
 body {
   font-family: 'Outfit', sans-serif;
   color: #333;
+  overflow-x: hidden;
 }
 
 .main-wrapper {
@@ -150,7 +151,7 @@ body {
   }
 
   .logo img {
-    height: 150px;
+    height: 58px;
     margin-bottom: 10px;
   }
 
@@ -175,6 +176,19 @@ body {
 
   .about-container {
     padding: 30px !important;
+  }
+
+  .about-container h1 {
+    font-size: 36px;
+  }
+
+  .about-container h2 {
+    font-size: 24px;
+  }
+
+  .about-container p,
+  .about-container li {
+    font-size: 18px;
   }
 
   .btn {

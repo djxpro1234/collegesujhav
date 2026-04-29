@@ -17,16 +17,16 @@
   background: #fff;
   width: 90%;
   max-width: 460px;
+  max-height: 92vh;
   border-radius: 12px;
   overflow: hidden;
   box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
-  padding-right: 10px;
 }
 
 .popup-image {
   flex: 1;
-  min-width: 500px;
-  max-width: 400px;
+  min-width: 0;
+  max-width: 100%;
   background: #fff;
   object-position: center;
 }
@@ -85,23 +85,42 @@
 
 /* 📱 Responsive design */
 @media screen and (max-width: 768px) {
+  .popup-overlay {
+    padding: 12px;
+    align-items: flex-start;
+    overflow-y: auto;
+  }
+
   .popup-content {
     flex-direction: column;
+    width: 100%;
+    max-width: 420px;
+    margin: 18px auto;
   }
 
   .popup-image {
-    height: 200px;
+    height: 150px;
     max-width: 100%;
   }
 
   .popup-image img {
     object-fit: cover;
     height: 100%;
-    width: 110%;
+    width: 100%;
   }
 
   .popup-box {
-    padding: 20px;
+    padding: 18px;
+  }
+
+  .popup-box h2 {
+    font-size: 20px;
+    padding-right: 22px;
+  }
+
+  .popup-box input,
+  .popup-box select {
+    margin-bottom: 10px;
   }
 }
 
