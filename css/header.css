@@ -14,6 +14,9 @@ body {
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
 }
 
 .logo {
@@ -33,6 +36,7 @@ body {
   background: none;
   border: none;
   cursor: pointer;
+  padding: 12px;
 }
 
 .nav-menu {
@@ -109,16 +113,25 @@ body {
 
 /* MOBILE VIEW */
 @media (max-width: 768px) {
+  .container {
+    padding: 0 14px;
+  }
+
+  .logo img {
+    height: 58px;
+    margin-left: 0;
+  }
+
   .menu-toggle {
     display: block;
-    margin-right: 40px;
+    margin-right: 0;
   }
 
   .nav-menu {
     display: none;
     width: 100%;
     background-color: #fce2e2;
-    margin-top: 10px;
+    margin-top: 0;
   }
 
   .nav-menu.open {
@@ -128,6 +141,18 @@ body {
   .nav-menu ul {
     flex-direction: column;
     align-items: center;
+    width: 100%;
+  }
+
+  .nav-menu li {
+    width: 100%;
+    text-align: center;
+  }
+
+  .nav-menu a,
+  .dropdown-toggle {
+    width: 100%;
+    padding: 14px 18px;
   }
 
   .dropdown:hover .dropdown-menu {
@@ -145,14 +170,13 @@ body {
 
   .dropdown.open .dropdown-menu {
     display: block;
-    padding-left: 170px;
-    padding-right: 170px;
+    padding-left: 0;
+    padding-right: 0;
   }
   
   .dropdown button{
     margin:0 auto;
     display: block;
-    padding-top: 15px;
     font-size: 16px;
   }
 

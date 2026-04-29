@@ -3,6 +3,7 @@ body {
   margin: 0;
   padding: 0;
   background: #fff;
+  overflow-x: hidden;
 }
 
 .course-detail-container {
@@ -112,5 +113,49 @@ a {
 @media (max-width: 768px) {
   .course-detail-container {
     flex-direction: column;
+    margin: 24px auto;
+    gap: 24px;
+  }
+
+  .main-heading {
+    font-size: 32px;
+  }
+
+  .mini-card {
+    padding: 8px;
+  }
+
+  .mini-card img {
+    width: 88px;
+    height: 88px;
+    object-fit: cover;
+  }
+
+  .features-box button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .course-detail-container {
+    padding: 0 14px;
+  }
+
+  .main-heading {
+    font-size: 28px;
+  }
+
+  .course-content h3 {
+    font-size: 20px;
+    line-height: 1.3;
+  }
+
+  .mini-card {
+    align-items: flex-start;
+  }
+
+  .mini-card img {
+    width: 80px;
+    height: 80px;
   }
 }
